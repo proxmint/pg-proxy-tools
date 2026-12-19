@@ -4,7 +4,7 @@ MODULE_big   = proxy_tools
 OBJS         = src/proxy_tools.o src/proxy_line.o
 DATA_built   = sql/proxy_tools--$(EXTVERSION).sql
 PG_CFLAGS    = -Wno-declaration-after-statement
-REGRESS      = proxy_tools
+REGRESS      = functions
 REGRESS_OPTS = --inputdir=test
 EXTRA_CLEAN  = build results
 
