@@ -1,0 +1,21 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    name: PostgreSQL ${{ matrix.pg }}
+    runs-on: ubuntu-latest
+    container: pgxn/pgxn-tools
+    strategy:
+      fail-fast: false
+      matrix:
+        pg: [18, 17, 16, 15, 14, 13]
+    steps:
+      - run: pg-start ${{ matrix.pg }}
+      - uses: actions/checkout@v4
+      - run: pg-build-test
+      - if: matrix.pg == 18
+        run: validate_pgxn_meta META.json && make fuzz

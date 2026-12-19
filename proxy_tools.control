@@ -1,0 +1,5 @@
+comment = 'Parse, clean and build proxy strings'
+default_version = '0.1.0'
+module_pathname = '$libdir/proxy_tools'
+relocatable = true
+trusted = true

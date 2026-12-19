@@ -1,0 +1,9 @@
+*.o
+*.so
+*.dylib
+*.bc
+*.zip
+/build/
+/results/
+/regression.*
+/sql/proxy_tools--*.sql

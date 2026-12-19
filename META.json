@@ -1,0 +1,30 @@
+{
+  "name": "proxy_tools",
+  "abstract": "Parse, clean and build proxy strings",
+  "description": "Reads proxy lines in any common format (host:port:user:pass, user:pass@host:port, proxy URLs) into columns, and writes them as one clean URL. Works on text only and makes no network requests.",
+  "version": "0.1.0",
+  "maintainer": "Proxmint <support@proxmint.com>",
+  "license": "mit",
+  "provides": {
+    "proxy_tools": {
+      "abstract": "Parse, clean and build proxy strings",
+      "file": "sql/proxy_tools.sql",
+      "docfile": "README.md",
+      "version": "0.1.0"
+    }
+  },
+  "prereqs": {
+    "runtime": { "requires": { "PostgreSQL": "13.0.0" } }
+  },
+  "resources": {
+    "homepage": "https://proxmint.com",
+    "bugtracker": { "web": "https://github.com/proxmint/pg-proxy-tools/issues" },
+    "repository": {
+      "url": "https://github.com/proxmint/pg-proxy-tools.git",
+      "web": "https://github.com/proxmint/pg-proxy-tools",
+      "type": "git"
+    }
+  },
+  "meta-spec": { "version": "1.0.0", "url": "https://pgxn.org/meta/spec.txt" },
+  "tags": ["proxy", "proxies", "parsing", "url", "text", "functions"]
+}
